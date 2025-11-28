@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>No , I'm not a Human</title>
+    <link href="https://fonts.googleapis.com/css2?family=Nosifer&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&family=JetBrains+Mono:wght@400;700&display=swap"
+     rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="header-container">
+           <div class="logo">
+  <img src="pics/Header.webp" alt="Game Logo" style="height:60px;" />
+</div>
+            <nav id="nav-menu">
+                <a href="#" data-page="home" class="nav-link active">Trang Chủ</a>
+                <a href="#" data-page="game" class="nav-link">Game</a>
+                <a href="#" data-page="blog" class="nav-link">Blog</a>
+                <a href="#" data-page="contact" class="nav-link">Liên Hệ</a>
+            </nav>
+            <button class="theme-toggle" id="theme-toggle">🌙</button>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <main>
+       
+        <section id="home-page" class="page-section active">
+            <div class="hero">
+                <div class="hero-content">
+                    <h1 style="color: rgb(44, 193, 84);">Khám Phá Thế Giới Indie</h1>
+                    <p>Bước vào một hành trình tuyệt vời với Eclipse Realm</p>
+                     <a class="btn" href="https://store.steampowered.com/app/3180070/No_Im_not_a_Human/" target="_blank">📥 Tải Demo Ngay</a>
+ <button class="btn btn-secondary" onclick="addToWishlist()">❤️ Thêm Wishlist</button>
+
+                </div>
+            </div>
+
+          <h2 class="section-title" style="color: rgb(44, 193, 84);">🎮 Game Nổi Bật</h2>
+          <div class="featured-slider-card">
+    <img id="slider-img" src="images/game1.jpg" alt="Slider" />
+</div>
+
+<div class="featured-gallery">
+    <img src="pics/a1.jpg" class="gallery-thumb" alt="agame 1">
+    <img src="pics/a2.jpg" class="gallery-thumb" alt="agame 2">
+    <img src="pics/a3.jpg" class="gallery-thumb" alt="agame 3">
+    <img src="pics/a4.jpg" class="gallery-thumb" alt="agame 4">
+    <img src="pics/a5.jpg" class="gallery-thumb" alt="agame 5">
+</div>
+
+
+<div id="lightbox" class="lightbox" onclick="closeLightbox()" style="display:none;">
+    <img id="lightbox-img" src="" alt="Phóng to ảnh">
+</div>
+
+
+         <div style="text-align:center;">
+  <img src="pics/Keyart_no logo.webp" alt="Trailer" style="width:100%;max-width:560px;border-radius:14px;">
+  <br>
+  <a href="https://youtu.be/givj8SuSwSg" target="_blank" style="display:inline-block;padding:12px 24px;background:#ff6b35;color:#fff;border-radius:8px;text-decoration:none;font-weight:bold;margin-top:1rem;">
+    XEM TRAILER TRÊN YOUTUBE
+  </a>
+</div>
+
+        </section>
+
+     
+        <section id="game-page" class="page-section">
+            <div class="game-banner"> No, I'm not a Human</div>
+
+            <div class="game-info">
+                <div class="game-header">
+                    <div class="game-header-left">
+                        <h1>No, I'm not a Human</h1>
+                        <div class="game-genres">
+                            <span class="genre-tag">Visual Novel</span>
+                            <span class="genre-tag">Survival</span>
+                            <span class="genre-tag">Psychological Horror</span>
+                        </div>
+                        <div class="game-meta">
+                            <div class="meta-item">
+                                <span class="meta-label">Rating:</span> ★★★★★ 4.6/5
+                            </div>
+                            <div class="meta-item">
+                                <span class="meta-label">Release:</span> 15 thg09, 2025
+                            </div>
+                            <div class="meta-item">
+                                <span class="meta-label">Developer:</span> Trioskaz
+                            </div>
+                        </div>
+                    </div>
+                    <div class="price-section">
+                        <h3>Giá</h3>
+                        <div class="price">209.000đ</div>
+                        <a class="btn" style="margin-top:1rem;width:100%;display:block;text-align:center;background:#25b675;color:#fff;border-radius:8px;padding:11px 0;font-weight:bold;text-decoration:none;" 
+   href="https://store.steampowered.com/app/3180070/No_Im_not_a_Human" target="_blank">
+   💳 Mua Ngay
+</a>
+
+                    </div>
+                </div>
+            </div>
+
+            <div class="story-section">
+                <h2> ! Về trò chơi </h2>
+                <p style="color: #b93c2f;"> Không hoảng loạn </p>
+ <p>Bình minh. Hoàng hôn của Trái Đất. Thế giới đang kết thúc. Những luồng khí cay xè của những con phố cháy nắng tràn ngập không khí. Những xác chết cháy đen thui, quằn quại thành những hình thù đau đớn dọc đường. Chỉ cần nhìn ra ngoài cũng đủ làm cay mắt. Nơi ẩn náu duy nhất là màn đêm.
+Nhưng đêm tối thuộc về những vị khách. </p>
+<p style="color: #b93c2f;">Hãy để những người phù hợp vào</p>
+<p>Một tiếng gõ cửa. Một giọng nói cô độc, van xin nơi ẩn náu. Họ trông giống chúng ta. Nói năng giống chúng ta. Mùi giống chúng ta. Họ có phải là chúng ta không? Hãy tìm kiếm những dấu hiệu.</p>
+<p  style="color: #b93c2f;">Khách của bạn, cái chết của bạn</p>
+<p>Cô lập không phải là một lựa chọn. Những vị khách sẽ áp đảo chúng ta. Hãy cho một số người vào. Hãy lắng nghe câu chuyện của họ. Một số sẽ giúp đỡ. Một số sẽ cần giúp đỡ.
+
+Một số là Khách tham quan.</p>
+<p style="color: #b93c2f;">Làm những gì bạn phải làm</p>
+<p style="color: red;">Khách đến giết. Giết chúng trước. Thẩm vấn khách. Làm những gì cần làm.</p>
+              </div>
+
+            <div class="requirements-section">
+                <h2>⚙️ Yêu Cầu Hệ Thống</h2>
+                <div class="requirements-grid">
+                    <div>
+                        <div class="requirement-column">
+                            <h3>Tối Thiểu</h3>
+                            <div class="requirement-item">
+                                <span class="requirement-label">OS:</span>
+                                <span>Windows 10</span>
+                            </div>
+                            <div class="requirement-item">
+                                <span class="requirement-label">CPU:</span>
+                                <span>Intel core i5</span>
+                            </div>
+                            <div class="requirement-item">
+                                <span class="requirement-label">RAM:</span>
+                                <span>2 GB</span>
+                            </div>
+                            <div class="requirement-item">
+                                <span class="requirement-label">GPU:</span>
+                                <span>GTX 960</span>
+                            </div>
+                            
+                        </div>
+                    </div>
+                    <div>
+                        <div class="requirement-column">
+                            <h3>Khuyến Nghị</h3>
+                            <div class="requirement-item">
+                                <span class="requirement-label">OS:</span>
+                                <span>Windows 10</span>
+                            </div>
+                            <div class="requirement-item">
+                                <span class="requirement-label">CPU:</span>
+                                <span>Intel core i5</span>
+                            </div>
+                            <div class="requirement-item">
+                                <span class="requirement-label">RAM:</span>
+                                <span> 2 GB</span>
+                            </div>
+                            <div class="requirement-item">
+                                <span class="requirement-label">GPU:</span>
+                                <span>GTX 960</span>
+                            </div>
+                            
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="gallery-section">
+                <h2 class="section-title" style="color: rgb(24, 202, 24);"><i class="fa-solid fa-gamepad"> Ảnh thực tế</i></h2>
+                <div class="gallery-grid">
+                    <div class="gallery-item"> <img src="pics/No-Im-not-a-Human-Prophet.jpg" ></div>
+                    <div class="gallery-item"><img src="pics/No-Im-not-a-human-Entrance-Door-at-Night-1536x864.webp"></div>
+                    <div class="gallery-item"><img src="pics/No-Im-Not-a-Human-Visitors.webp"></div>
+                    <div class="gallery-item"><img src="pics/artworks-cZ3V03Pap2kJNALo-6Bo8EQ-t500x500.jpg"></div>
+                </div>
+            </div>
+        </section>
+
+       
+        <section id="blog-page" class="page-section">
+            <h2 class="section-title" style="color: rgb(56, 143, 56);" > Blog - Cập Nhật Phát Triển</h2>
+
+            <div class="blog-grid">
+                <div class="blog-card">
+                    <div class="blog-thumbnail"><img src="pics/Header.webp"></div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span>28/10/2025</span>
+                            <span>Dev Team</span>
+                        </div>
+                        <h3 class="blog-title">Patch #2</h3>
+                        <p class="blog-excerpt">Cập nhật nhỏ , vá lỗi.</p>
+                       
+                    </div>
+                </div>
+
+                <div class="blog-card">
+                    <div class="blog-thumbnail"><img src="pics/upd1.png"></div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span>14/10/2025</span>
+                            <span>Dev Team</span>
+                        </div>
+                        <h3 class="blog-title">ĐÃ BÁN 500K BẢN VÀ BẢN CẬP NHẬT SẮP RA MẮT!</h3>
+                        <p class="blog-excerpt">Nội dung đề cập sẽ có vào cuối năm nay , theo dõi chúng tôi.</p>
+                        
+                    </div>
+                </div>
+
+                <div class="blog-card">
+                    <div class="blog-thumbnail"><img src="pics/upd.png"></div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span>20/09/2025</span>
+                            <span>Dev Team</span>
+                        </div>
+                        <h3 class="blog-title">100K BẢN ĐÃ BÁN !!!</h3>
+                        <p class="blog-excerpt">Tự động lưu khi thoát , sự kiện , nhiều ngôn ngữ thêm mới và nhiều hơn nữa !</p>
+                       
+                    </div>
+                </div>
+
+                <div class="blog-card">
+                    <div class="blog-thumbnail"><img src="pics/tr.png"></div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span>16/09/2025</span>
+                            <span>Dev Team</span>
+                        </div>
+                        <h3 class="blog-title">GAME ĐÃ RA MẮT !</h3>
+                        <p class="blog-excerpt"> MỞ RA , người chơi đang đợi.</p>
+                        
+                    </div>
+                </div>
+            </div>
+        </section>
+
+     
+        <section id="contact-page" class="page-section">
+            <h2 class="section-title">📧 Liên Hệ Với Chúng Tôi</h2>
+
+            <div class="card" style="max-width: 600px; margin: 2rem auto; color: var(--white);">
+                <div class="card-content">
+                    <p>Bạn có câu hỏi hoặc muốn hợp tác? Hãy liên hệ với chúng tôi qua các kênh bên dưới:</p>
+                    <div style="margin-top: 2rem; line-height: 2;">
+                        <p><strong>Web-site:</strong> http://trioskazgames.tilda.ws/home</p>
+                        <p><strong>Discord:</strong> https://discord.com/invite/CFgZprtNx6</p>
+                        <p><strong>Twitter:</strong> https://x.com/trioskaz</p>
+                        <p><strong>Telegram:</strong>  https://t.me/Trioskaz</p>
+                        <p><strong>TikTok:</strong> https://www.tiktok.com/@trioskaz</p>
+                        <p><strong>Email:</strong> trioskaz@gmail.com</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="newsletter">
+                <h4 style="margin-bottom: 0.8rem;">Đăng Ký Nhận Tin Tức</h4>
+                <input type="email" placeholder="Email của bạn" id="newsletter-email">
+                <button onclick="subscribeNewsletter()">Đăng Ký</button>
+            </div>
+
+            <div class="social-links">
+              
+                <a href="https://x.com/trioskaz" title="Twitter"><i class="fa-brands fa-x-twitter">Tz</i></a>
+                <a href="https://discord.com/invite/CFgZprtNx6" title="Discord"><i class="fab fa-discord"></i></a>
+                <a href="https://www.tiktok.com/@trioskaz?_t=8lbcU3Db4Pi&_r=1" title="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+            </div>
+
+            <div class="footer-links">
+                <a href="https://boosty.to/trioskaz/posts/0ace7567-8dcc-43e3-a595-dce98e461d0a" target="_blank">Về Chúng Tôi</a>
+                <a href="https://noimnota-human.com/privacy-policy/">Chính sách bảo mật</a>
+                <a href="#">Điều khoản dịch vụ</a>
+                <a href="#contact-page" >Liên hệ</a>
+
+            </div>
+
+            <p>&copy; Bản quyền Game thuộc Trioskaz</p>
+        </div>
+    </footer>
+
+    <script>
+      
+        const themeToggle = document.getElementById('theme-toggle');
+        const htmlElement = document.documentElement;
+        const savedTheme = localStorage.getItem('theme') || 'dark';
+
+        if (savedTheme === 'light') {
+            document.body.classList.add('light-mode');
+            themeToggle.textContent = '☀️';
+        }
+
+        themeToggle.addEventListener('click', () => {
+            document.body.classList.toggle('light-mode');
+            const isLightMode = document.body.classList.contains('light-mode');
+            themeToggle.textContent = isLightMode ? '☀️' : '🌙';
+            localStorage.setItem('theme', isLightMode ? 'light' : 'dark');
+        });
+
+        
+        const hamburger = document.getElementById('hamburger');
+        const navMenu = document.getElementById('nav-menu');
+
+        hamburger.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+        });
+
+      
+        const navLinks = document.querySelectorAll('.nav-link');
+        const pageSections = document.querySelectorAll('.page-section');
+
+        navLinks.forEach(link => {
+            link.addEventListener('click', (e) => {
+                e.preventDefault();
+                const page = link.getAttribute('data-page');
+                switchPage(page);
+                navMenu.classList.remove('active');
+            });
+        });
+
+        function switchPage(page) {
+          
+            pageSections.forEach(section => {
+                section.classList.remove('active');
+            });
+
+           
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+            });
+
+            
+            const selectedSection = document.getElementById(page + '-page');
+            if (selectedSection) {
+                selectedSection.classList.add('active');
+            }
+
+            
+            const activeLink = document.querySelector(`[data-page="${page}"]`);
+            if (activeLink) {
+                activeLink.classList.add('active');
+            }
+
+        
+            window.scrollTo(0, 0);
+        }
+
+        function switchToGame() {
+            switchPage('game');
+        }
+
+       
+        function downloadDemo() {
+            alert('🎮 Demo đã sẵn sàng tải về!\n\nTrong ứng dụng thực, điều này sẽ liên kết đến server tải về.');
+        }
+
+        function addToWishlist() {
+            alert('❤️ Đã thêm No , Im not a human vào Wishlist của bạn!');
+        }
+
+        function subscribeNewsletter() {
+            const email = document.getElementById('newsletter-email').value;
+            if (email) {
+                alert('✅ Cảm ơn bạn đã đăng ký! Hãy kiểm tra email của bạn.');
+                document.getElementById('newsletter-email').value = '';
+            } else {
+                alert('⚠️ Vui lòng nhập email của bạn.');
+            }
+        }
+
+      
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                const href = this.getAttribute('href');
+                if (href !== '#' && !this.classList.contains('nav-link')) {
+                    e.preventDefault();
+                    const element = document.querySelector(href);
+                    if (element) {
+                        element.scrollIntoView({
+                            behavior: 'smooth'
+                        });
+                    }
+                }
+            });
+        });
+       
+const sliderImages = [
+  'pics/a1.jpg',
+  'pics/a2.jpg',
+  'pics/a3.jpg',
+  'pics/a4.jpg',
+  'pics/a5.jpg'
+];
+let currentSlider = 0;
+
+function showNextSliderImg() {
+  currentSlider = (currentSlider + 1) % sliderImages.length;
+  document.getElementById('slider-img').src = sliderImages[currentSlider];
+}
+
+
+setInterval(showNextSliderImg, 2500);
+
+
+document.querySelectorAll('.gallery-thumb').forEach((img, idx) => {
+  img.addEventListener('click', function() {
+    currentSlider = idx;
+    document.getElementById('slider-img').src = sliderImages[currentSlider];
+  });
+});
+
+
+
+
+
+    </script>
+</body>
+</html>
